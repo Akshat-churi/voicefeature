@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Pink Line Live</string>
+    <string name="header_title">Pink Line Announcements Live</string>
+    <string name="header_tagline">Every Pink Line announcement, in your language.</string>
+    <string name="privacy_notice">Audio is processed only to read announcements and is not stored.</string>
+    <string name="start_listening">Start listening</string>
+    <string name="stop_listening">Stop</string>
+    <string name="demo_mode">Demo mode</string>
+    <string name="stop_demo">Stop demo</string>
+    <string name="read_aloud">Read aloud</string>
+    <string name="stop_reading">Stop reading</string>
+    <string name="show_original">Show original</string>
+    <string name="hide_original">Hide original</string>
+    <string name="district_court_interchange_title">Interchange here for Metro Lines 1 and 2</string>
+    <string name="terminal_station_notice">End of the line, please exit the train</string>
+    <string name="firebase_sample_notice">Sample AI mode: Enable Firebase AI Logic to connect live Gemini audio understanding.</string>
+</resources>

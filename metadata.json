@@ -1,0 +1,6 @@
+{
+  "name": "Pink Line Live",
+  "description": "Live Pune Metro Line 3 (Pink Line) public-address announcement listener and multilingual translator powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
